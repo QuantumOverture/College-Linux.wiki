@@ -1,11 +1,11 @@
 **Goal of this tutorial section: Intro to basic file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage,in-built directories, mounting**
 
-1) Cases --> if(CommandLine.value.substr(0,...) == "mkdir")
+# Cases --> if(CommandLine.value.substr(0,...) == "mkdir")
 * add to file structure
 * convert name properly(make all spaces \" " ) 
 else if(...)
 
-2) Global Variables to store:
+# Global Variables to store:
 * Hashtable(http://pietschsoft.com/post/2015/09/05/JavaScript-Basics-How-to-create-a-Dictionary-with-KeyValue-pairs): var ht = {"hi":[2,3,4]};
 ht["hi"].push(5);
 
@@ -13,16 +13,14 @@ ht["hi"].push(5);
 * hashtable --> hashtable["name of directory"] =  {[DIRECTORIES]     [1234(everyone else is a string)]<--Line separates file from directories   [FILES]}--->vector
 * hashtable that holds strings that represent files and executables
 
-3) Commands [https://www.tutorialspoint.com/unix/unix-file-system.htm]
+# Commands [https://www.tutorialspoint.com/unix/unix-file-system.htm]
 *cd "into_a_directory" --> check if it possible by going into hashtable[Current_Working_Directory] --> if "into_a_directory" there go into it --> Current_Working_Directory =  "into_a_directory"
 
 *mkdir --> add directory to hashtable[Current_Working_Directory] 
 
-
-* Info commands ls,cat,head,tail,pwd, whereis,which,more,file,less.(Don't forget that piping is a thing and make all output "pipeable" ---> think about them later[write'em down here]
-
 * rm (file) ---> check if it possible by going into hashtable[Current_Working_Directory]--->  if (file) there go into it -->delete file_hashtable[(file)] and delete file from directory hashtable as well
-1. [delete keyword https://stackoverflow.com/questions/346021/how-do-i-remove-objects-from-a-javascript-associative-array] 2. [Check length/size: Object.keys(file_hashtable).length {https://stackoverflow.com/questions/10563251/length-of-a-javascript-associative-array}]
+1. [delete keyword https://stackoverflow.com/questions/346021/how-do-i-remove-objects-from-a-javascript-associative-array]
+2. [Check length/size: Object.keys(file_hashtable).length {https://stackoverflow.com/questions/10563251/length-of-a-javascript-associative-array}]
 
 
 *rmdir(dir) --> same thing as rm but a directory instead --> delete hashtable[(dir)]
@@ -32,6 +30,7 @@ ht["hi"].push(5);
 3. For file move into new directory --> copy old file --> go to new directory and add it there --> delete old file from old directory
 *cp --> copy old file --> go to new directory and add it there
 *touch --> create file in file and directory hashtable[in current_directory]
-
+### Info commands
+ ls,cat,head,tail,pwd, whereis,which,more,file,less.(Don't forget that piping is a thing and make all output "pipeable" ---> think about them later[write'em down here]
 
 ***
