@@ -31,6 +31,8 @@ ht["hi"].push(5);
 *cp --> copy old file --> go to new directory and add it there
 *touch --> create file in file and directory hashtable[in current_directory]
 ### Info commands
- ls,cat,head,tail,pwd, whereis,which,more,file,less.(Don't forget that piping is a thing and make all output "pipeable" ---> think about them later[write'em down here]
+**ls,cat,head,tail,pwd, whereis,which,more,file,less.(Don't forget that piping is a thing and make all output "pipeable"**
+*ls[no flags currently] --> 
 
 ***
+Parsing and command resolution(O_O)
