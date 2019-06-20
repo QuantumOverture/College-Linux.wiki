@@ -9,7 +9,7 @@ else if(...)
 * Hashtable(http://pietschsoft.com/post/2015/09/05/JavaScript-Basics-How-to-create-a-Dictionary-with-KeyValue-pairs): var ht = {"hi":[2,3,4]};
 ht["hi"].push(5);
 * Current_Working_Directory(for pwd and hashtable structure)
-* hashtable --> hashtable["name of directory"] =  {[DIRECTORIES]     [|]<--Line separates file from directories   [FILES]}--->vector
+* hashtable --> hashtable["name of directory"] =  {[DIRECTORIES]     [1234(everyone else is a string)]<--Line separates file from directories   [FILES]}--->vector
 * hashtable that holds strings that represent files and executables
 
 3) Commands [https://www.tutorialspoint.com/unix/unix-file-system.htm]
