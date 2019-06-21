@@ -1,4 +1,4 @@
-**Goal of this tutorial section: Intro to basic file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage,in-built directories, mounting**
+**Goal of this tutorial section: Intro to _**basic**_ file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage,in-built directories, mounting**
 
 # Cases --> if(CommandLine.value.substr(0,...) == "mkdir")
 * add to file structure
@@ -30,9 +30,19 @@ ht["hi"].push(5);
 3. For file move into new directory --> copy old file --> go to new directory and add it there --> delete old file from old directory
 *cp --> copy old file --> go to new directory and add it there
 *touch --> create file in file and directory hashtable[in current_directory]
-### Info commands
-**ls,cat,head,tail,pwd, whereis,which,more,file,less.(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
+### Info commands ==> each output given to one of two functions: the redirection/pipe function or terminal output 
+**ls,cat,head,tail,pwd, _whereis,which,more,file,less_[currently not implemented].(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
 *ls[no flags currently :( ] --> print contents of current directory
+*cat --> prints contents of file[checks if file in current directory]
+*head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory](-n flag implemented here but others not so much)
+*pwd --> print current directory
+*whereis,which,more,file,less --> currently not planned/implemented
+
+***
+# Piping and file/output redirection
+For piping and redirection : search for the | or >/< and then --> we call use the redirection/pipe function otherwise the terminal output function. 
+* terminal output function --> puts stuff on old commands table.
+* redirection/pipe function --> each output command resolved-->becomes output for the piped command
 
 ***
 Parsing and command resolution(O_O)
