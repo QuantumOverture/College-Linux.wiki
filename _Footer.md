@@ -1,1 +1,1 @@
-If I have said anything that is factually incorrect, please let me know by commenting on my blog leadzincandcopper.blogspot.com
+If I have said anything that is factually incorrect, please let me know by commenting on my blog leadzincandcopper.blogspot.com or (if convenient for you) leave an issue in the issue tab
