@@ -32,11 +32,11 @@ ht["hi"].push(5);
 *touch --> create file in file and directory hashtable[in current_directory]
 ### Info commands ==> each output given to one of two functions: the redirection/pipe function or terminal output 
 **ls,cat,head,tail,pwd, _whereis,which,more,file,less_[currently not implemented].(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
-*ls[no flags currently :( ] --> print contents of current directory
-*cat --> prints contents of file[checks if file in current directory]
-*head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory](-n flag implemented here but others not so much)
-*pwd --> print current directory
-*whereis,which,more,file,less --> currently not planned/implemented
+* ls[no flags currently :( ] --> print contents of current directory
+* cat --> prints contents of file[checks if file in current directory]
+* head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory](-n flag implemented here but others not so much)
+* pwd --> print current directory
+* whereis,which,more,file,less --> currently not planned/implemented
 
 ***
 # Piping and file/output redirection
