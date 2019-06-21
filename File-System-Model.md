@@ -6,9 +6,7 @@
 else if(...)
 
 # Global Variables to store:
-* Hashtable(http://pietschsoft.com/post/2015/09/05/JavaScript-Basics-How-to-create-a-Dictionary-with-KeyValue-pairs): var ht = {"hi":[2,3,4]};
-ht["hi"].push(5);
-
+* Hashtable(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
 * Current_Working_Directory(for pwd and hashtable structure)
 * hashtable --> hashtable["name of directory"] =  {[DIRECTORIES]     [1234(everyone else is a string)]<--Line separates file from directories   [FILES]}--->vector
 * hashtable that holds strings that represent files and executables
