@@ -22,7 +22,6 @@ ht["hi"].push(5);
 1. [delete keyword https://stackoverflow.com/questions/346021/how-do-i-remove-objects-from-a-javascript-associative-array]
 2. [Check length/size: Object.keys(file_hashtable).length {https://stackoverflow.com/questions/10563251/length-of-a-javascript-associative-array}]
 
-
 *rmdir(dir) --> same thing as rm but a directory instead --> delete hashtable[(dir)]
 *mv(not handling multi file transfer)[used Computerhope.com] --> both files or directories then rename :
 1. For file rename--> delete old element in directory hash table and add new one --> in file hashtable copy contents of old to new.
@@ -36,13 +35,19 @@ ht["hi"].push(5);
 * cat --> prints contents of file[checks if file in current directory]
 * head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory](-n flag implemented here but others not so much)
 * pwd --> print current directory
-* whereis,which,more,file,less --> currently not planned/implemented
+* whereis,which,more,file,less --> currently not planned/implemented[might be in future tough]
 
 ***
 # Piping and file/output redirection
 For piping and redirection : search for the | or >/< and then --> we call use the redirection/pipe function otherwise the terminal output function. 
 * terminal output function --> puts stuff on old commands table.
 * redirection/pipe function --> each output command resolved-->becomes output for the piped command
-
 ***
 # Parsing and command resolution
+0. check for piping and redirection (set local variable here)
+1. split command into an array--> separated by spaces.
+2. if arr[0] is a valid command --> check if valid parameters exist (later --> internal command checks)
+3. function for each command --> call it --> return "all good" or output(depending if this a command like ls or mv)
+4. if piping and redirection involved call redirection/pipe function (internal calls command functions to resolve initial command that has the redirection and pipping) -->does end up calling terminal output function--> otherwise  terminal output function
+5. reset local piping and redirection flag.
+6. if command doesn't exist tell user --> it doesn't exist(who would of thought 😨 )
