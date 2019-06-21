@@ -45,4 +45,4 @@ For piping and redirection : search for the | or >/< and then --> we call use th
 * redirection/pipe function --> each output command resolved-->becomes output for the piped command
 
 ***
-Parsing and command resolution(O_O)
+# Parsing and command resolution
