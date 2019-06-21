@@ -8,7 +8,7 @@ else if(...)
 # Global Variables to store:
 * Hashtable(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
 * Current_Working_Directory(for pwd and hashtable structure)
-* hashtable --> hashtable["name of directory"] =  {[DIRECTORIES]     [1234(everyone else is a string)]<--Line separates file from directories   [FILES]}--->vector
+* hashtable --> hashtable["name of directory"] =  {[DIRECTORIES]     ["|"]<--Line separates file from directories   [FILES]}--->vector
 * hashtable that holds strings that represent files and executables
 
 # Commands [https://www.tutorialspoint.com/unix/unix-file-system.htm]
