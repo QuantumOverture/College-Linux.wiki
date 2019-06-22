@@ -24,8 +24,8 @@ else if(...)
 1. For file rename--> delete old element in directory hash table and add new one --> in file hashtable copy contents of old to new.
 2. For directory rename--> delete old element in directory hash table and add new one --> in directory hash table copy contents of old to new.
 3. For file move into new directory --> copy old file --> go to new directory and add it there --> delete old file from old directory
-*cp --> copy old file --> go to new directory and add it there
-*touch --> create file in file and directory hashtable[in current_directory]
+* cp --> copy old file --> go to new directory and add it there
+* touch --> create file in file and directory hashtable[in current_directory]
 ### Info commands ==> each output given to one of two functions: the redirection/pipe function or terminal output 
 **ls,cat,head,tail,pwd, _whereis,which,more,file,less_[currently not implemented].(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
 * ls[no flags currently :( ] --> print contents of current directory
