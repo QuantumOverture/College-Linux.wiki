@@ -1,4 +1,7 @@
-**Goal of this tutorial section: Intro to _**basic**_ file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage,in-built directories, mounting**
+**Goal of this tutorial section: Intro to _**basic**_ file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage, mounting**
+
+# BIG CHANGE(6/22/2019):
+* Now focus is on providing full file-system experience and piping and redirection (VIM,BASH,GIT,and Valgrind lessons have been postponed). So flags and full command functionality below is full priority :)
 
 # Cases --> if(CommandLine.value.substr(0,...) == "mkdir")
 * add to file structure
@@ -24,10 +27,10 @@ else if(...)
 1. For file rename--> delete old element in directory hash table and add new one --> in file hashtable copy contents of old to new.
 2. For directory rename--> delete old element in directory hash table and add new one --> in directory hash table copy contents of old to new.
 3. For file move into new directory --> copy old file --> go to new directory and add it there --> delete old file from old directory
-* cp [only file copy & multi-file-->no dir copy]--> copy old file --> go to new directory and add it there[https://www.geeksforgeeks.org/cp-command-linux-examples/]
+* cp --> copy old file --> go to new directory and add it there[https://www.geeksforgeeks.org/cp-command-linux-examples/]
 * touch --> create file in file and directory hashtable[in current_directory]
 ### Info commands ==> each output given to one of two functions: the redirection/pipe function or terminal output 
-**ls,cat,head,tail,pwd, _whereis,which,more,file,less_[currently not implemented].(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
+**ls,cat,head,tail,pwd,whereis,which,more,file,less.(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
 * ls[no flags currently :( ] --> print contents of current directory
 * cat --> prints contents of file[checks if file in current directory]
 * [Currently not planned/implemented]head(also tail) [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory]
