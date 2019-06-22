@@ -24,13 +24,13 @@ else if(...)
 1. For file rename--> delete old element in directory hash table and add new one --> in file hashtable copy contents of old to new.
 2. For directory rename--> delete old element in directory hash table and add new one --> in directory hash table copy contents of old to new.
 3. For file move into new directory --> copy old file --> go to new directory and add it there --> delete old file from old directory
-* cp [only file copy -->no multi-file & dir copy]--> copy old file --> go to new directory and add it there[https://www.geeksforgeeks.org/cp-command-linux-examples/]
+* cp [only file copy & multi-file-->no dir copy]--> copy old file --> go to new directory and add it there[https://www.geeksforgeeks.org/cp-command-linux-examples/]
 * touch --> create file in file and directory hashtable[in current_directory]
 ### Info commands ==> each output given to one of two functions: the redirection/pipe function or terminal output 
 **ls,cat,head,tail,pwd, _whereis,which,more,file,less_[currently not implemented].(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
 * ls[no flags currently :( ] --> print contents of current directory
 * cat --> prints contents of file[checks if file in current directory]
-* head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory](-n flag implemented here but others not so much)
+* head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory]
 * pwd --> print current directory
 * whereis,which,more,file,less --> currently not planned/implemented[might be in future tough]
 
