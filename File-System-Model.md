@@ -30,7 +30,7 @@ else if(...)
 **ls,cat,head,tail,pwd, _whereis,which,more,file,less_[currently not implemented].(Don't forget that piping is a thing and make all output "pipeable" and redirectable**
 * ls[no flags currently :( ] --> print contents of current directory
 * cat --> prints contents of file[checks if file in current directory]
-* head [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory]
+* [Currently not planned/implemented]head(also tail) [https://www.geeksforgeeks.org/head-command-linux-examples/] --> print first 10 lines of file if number not specified[checks if file in current directory]
 * pwd --> print current directory
 * whereis,which,more,file,less --> currently not planned/implemented[might be in future tough]
 
