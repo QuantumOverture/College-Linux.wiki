@@ -14,8 +14,7 @@ else if(...)
 # Commands [https://www.tutorialspoint.com/unix/unix-file-system.htm]
 *cd "into_a_directory" --> check if it possible by going into hashtable[Current_Working_Directory] --> if "into_a_directory" there go into it --> Current_Working_Directory =  "into_a_directory"
 
-*mkdir --> add directory to hashtable[Current_Working_Directory] 
-
+* mkdir --> add directory to hashtable[Current_Working_Directory] 
 * rm (file) ---> check if it possible by going into hashtable[Current_Working_Directory]--->  if (file) there go into it -->delete file_hashtable[(file)] and delete file from directory hashtable as well
 1. [delete keyword https://stackoverflow.com/questions/346021/how-do-i-remove-objects-from-a-javascript-associative-array]
 2. [Check length/size: Object.keys(file_hashtable).length {https://stackoverflow.com/questions/10563251/length-of-a-javascript-associative-array}]
