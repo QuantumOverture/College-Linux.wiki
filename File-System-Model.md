@@ -56,6 +56,6 @@ For piping and redirection : search for the | or >/< and then --> we call use th
 
 # Order of Implementation
 
-1. Path Resolution ==> new path and file path
+1. Path Resolution ==> new path and file path [NO TAB FUNCTIONALITY BECAUSE--> Javascript doesn't support that type of behavior :/(limiting focus with tab)]
 2. Commands(all + flags) ==> Make then their own functions and they return their output
 3. Piping and redirection
