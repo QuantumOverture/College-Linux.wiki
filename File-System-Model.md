@@ -51,3 +51,11 @@ For piping and redirection : search for the | or >/< and then --> we call use th
 4. if piping and redirection involved call redirection/pipe function (internal calls command functions to resolve initial command that has the redirection and pipping) -->does end up calling terminal output function--> otherwise  terminal output function
 5. reset local piping and redirection flag.
 6. if command doesn't exist tell user --> it doesn't exist(who would of thought 😨 )
+
+***
+
+# Order of Implementation
+
+1. Path Resolution ==> new path and file path
+2. Commands(all + flags) ==> Make then their own functions and they return their output
+3. Piping and redirection
