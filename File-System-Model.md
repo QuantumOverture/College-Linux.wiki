@@ -1,4 +1,4 @@
-**Goal of this tutorial section: Intro to _**basic**_ file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage, mounting**
+**Goal of this tutorial section: Intro to _**basic**_ file system commands and relative/absolute file path ---> skipping(currently but may change) memory usage, mounting,piping**
 
 # BIG CHANGE(6/22/2019):
 * Now focus is on providing full file-system experience and piping and redirection (VIM,BASH,GIT,and Valgrind lessons have been postponed). So neccessary command functionality below is full priority :)
@@ -57,5 +57,5 @@ For piping and redirection : search for the | or >/< and then --> we call use th
 # Order of Implementation
 
 1. Path Resolution ==> new path and file path [NO TAB FUNCTIONALITY BECAUSE--> Javascript doesn't support that type of behavior :/(limiting focus with tab)]
-2. Commands(all + flags(less flags now..I am not very patient 👌 🔥 💯 )) ==> Make then their own functions and they return their output[Also no chmod..soz]
-3. Piping and redirection
+2. Commands(all + flags ==> Make then their own functions and they return their output[Also no chmod..soz]
+3. Redirection
